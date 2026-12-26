@@ -1,28 +1,28 @@
 class Cmdjet < Formula
   desc "Run parallel terminal jobs and inspect incremental logs over MCP"
   homepage "https://github.com/luckysolanki902/cmdjet"
-  version "2.1.0"
+  version "2.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/luckysolanki902/cmdjet/releases/download/v#{version}/cmdjet-darwin-arm64.tar.gz"
-      sha256 "fbb68f5b0643d2f5272681ae52862d33d35e32909d5e03021110bde31201feb7"
+      sha256 "c2789e61e0d574ac0fac4a8ea7088fe7982cb013237a3318f66f9a805734f96b"
     end
     on_intel do
       url "https://github.com/luckysolanki902/cmdjet/releases/download/v#{version}/cmdjet-darwin-x64.tar.gz"
-      sha256 "6d880d4731232d05a7da31c6f941fc81983687df489541ee3088bff27f97e256"
+      sha256 "6c147f08138d66f043b040e4fe35384c846ba1f39b909b8be5b8562c62850809"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/luckysolanki902/cmdjet/releases/download/v#{version}/cmdjet-linux-arm64.tar.gz"
-      sha256 "d598a95e7673be669e9fb92b67613c42062baf55a321bffce36a5005ec8dbc1b"
+      sha256 "9ee96959168f1293c61b6a90dca53b29be5e1a68ebaa49b68da76b25fe3c82d2"
     end
     on_intel do
       url "https://github.com/luckysolanki902/cmdjet/releases/download/v#{version}/cmdjet-linux-x64.tar.gz"
-      sha256 "f55c375e3b16a4124023dd7d71fe8f0eca325a1009f638d7d3d98bbb7abcc7a6"
+      sha256 "a35bce1978950dd69339b483685d5dac5f5c748bfc5f494d21e82989e615bf70"
     end
   end
 
